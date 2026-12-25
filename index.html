@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>J-pro — Maison de couture à Kégué, Lomé | Prêt-à-porter & sur-mesure</title>
+<meta name="description" content="J-pro, maison de couture à Kégué (Lomé, Togo) : collection de prêt-à-porter « La Sape », couture sur mesure, école de stylisme et modélisme, conseil en habillement et événementiel. Commande simple via WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="J-pro — Maison de couture à Kégué, Lomé">
+<meta property="og:description" content="Prêt-à-porter, couture sur mesure, formation en stylisme et modélisme. Découvrez la collection « La Sape ».">
+<meta property="og:image" content="https://ayyadllckqhihwxbaggg.supabase.co/storage/v1/object/public/media/6a94fae0-2cc6-419d-8684-5eab4b8833c5/modeles/6be4a9ac-c04b-4322-bbda-6625d39670bb.jpg">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="https://j-promode.com/logo-jpro.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="#home" class="brand">
+      <img src="https://j-promode.com/logo-jpro.png" alt="Logo J-pro">
+      <span class="brand-text">
+        <strong>J-pro</strong>
+        <span>Maison de couture · Kégué, Lomé</span>
+      </span>
+    </a>
+    <nav class="main-nav">
+      <a href="#catalogue">Le catalogue</a>
+      <a href="#maison">La maison</a>
+      <a href="#services">Services</a>
+      <a href="#boutiques">Nous trouver</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn-cart" id="cartToggle" aria-haspopup="dialog">
+        Ma sélection <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero-media" id="heroMedia"></div>
+    <div class="wrap">
+      <div class="hero-content">
+        <p class="hero-ref" id="heroRef"></p>
+        <h1 id="heroName"></h1>
+        <p class="hero-price">dès <strong id="heroPrice"></strong></p>
+        <div class="hero-actions">
+          <a href="#catalogue" class="btn btn-gold">Découvrir la collection</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <!-- ============ CATALOGUE ============ -->
+  <section id="catalogue">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Le catalogue</p>
+          <h2>Toutes nos pièces</h2>
+        </div>
+        <p class="section-note">Prix indicatifs, confirmés par un commercial lors de votre échange sur WhatsApp. Disponibilité propre à la boutique J-pro One.</p>
+      </div>
+      <div class="filters" id="filters"></div>
+      <div class="catalogue-grid" id="catalogueGrid"></div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============ LA MAISON ============ -->
+  <section id="maison">
+    <div class="wrap maison">
+      <div>
+        <p class="eyebrow">Au-delà des collections</p>
+        <h2 style="margin-bottom:18px;">La maison J-pro</h2>
+      </div>
+      <div>
+        <p class="lead">Couture sur mesure, formation en stylisme et modélisme, conseil en habillement et événementiel.</p>
+        <p class="supporting" style="margin-top:18px;">Une maison née à Kégué, pensée pour habiller, former et conseiller — du vêtement fini jusqu'à la main qui l'a coupé.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Ce que nous faisons</p>
+          <h2>Nos services</h2>
+        </div>
+      </div>
+      <div class="services-list" id="servicesList"></div>
+    </div>
+  </section>
+
+  <hr class="divider">
+
+  <!-- ============ BOUTIQUES ============ -->
+  <section id="boutiques">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Nous trouver</p>
+          <h2>Notre boutique à Lomé</h2>
+        </div>
+      </div>
+      <div class="boutiques">
+        <div class="boutique-map">
+          <!--
+            Dès que l'adresse exacte est confirmée, remplacer ce bloc par :
+            <iframe src="https://www.google.com/maps/embed?pb=VOTRE_LIEN_EMBED" loading="lazy"></iframe>
+            (Google Maps → chercher le lieu → Partager → Intégrer une carte → copier le lien)
+          -->
+          <div class="map-placeholder">Carte à venir — dès que l'adresse exacte de la boutique est confirmée.</div>
+        </div>
+        <div class="boutique-list">
+          <div class="boutique-entry">
+            <span class="tag">Retrait en boutique</span>
+            <h3>J-pro One</h3>
+            <p>Lomé — adresse précise à venir.</p>
+            <p>Téléphone : à venir.</p>
+          </div>
+          <div class="boutique-entry">
+            <span class="tag">Rendez-vous, sur-mesure, école, renseignements</span>
+            <h3>La maison J-pro</h3>
+            <p><a href="https://wa.me/22899879191" class="btn btn-ghost" style="margin-top:10px;">WhatsApp de la maison</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>J-pro</h4>
+        <p>Maison de couture · Kégué, Lomé, Togo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Nous trouver</h4>
+        <a href="#boutiques">Notre boutique à Lomé</a>
+        <a href="https://wa.me/22899879191">WhatsApp de la maison</a>
+      </div>
+      <div class="footer-col">
+        <h4>Nous suivre</h4>
+        <!-- Lien Facebook à remplacer par la page officielle dès qu'elle existe -->
+        <a href="https://instagram.com/jproentreprise" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@j-promode" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.facebook.com/search/top?q=J-PRO%20Entreprise%20de%20mode" target="_blank" rel="noopener">Facebook</a>
+        <a href="mailto:jproentreprise@gmail.com">jproentreprise@gmail.com</a>
+      </div>
+    </div>
+    <div class="footer-disclaimer">
+      <p>Les prix sont indicatifs et confirmés par le commercial lors de votre échange. La disponibilité affichée correspond à la boutique sélectionnée.</p>
+      <p id="copyrightLine" style="margin-top:10px;"></p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/22899879191" class="fab-whatsapp" aria-label="Écrire à la boutique sur WhatsApp" target="_blank" rel="noopener">
+  <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.39 1.26 4.82L2 22l5.44-1.37a9.8 9.8 0 0 0 4.6 1.17h.01c5.46 0 9.9-4.45 9.9-9.91A9.84 9.84 0 0 0 12.04 2m0 18.12a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.1.78.83-3.02-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.54 3.7-8.23 8.24-8.23a8.2 8.2 0 0 1 5.83 2.41 8.17 8.17 0 0 1 2.4 5.82c0 4.54-3.7 8.23-8.24 8.23m4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.24-.64.81-.78.97-.14.17-.29.19-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.24-.02-.37.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.42-.14 0-.31-.01-.47-.01-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1s.9 2.44 1.03 2.6c.12.17 1.78 2.72 4.31 3.81.6.26 1.07.42 1.44.53.6.19 1.15.17 1.59.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.3"/></svg>
+</a>
+
+<!-- ============ PRODUCT MODAL ============ -->
+<div class="modal-overlay" id="productModal" role="dialog" aria-modal="true">
+  <div class="product-modal">
+    <div class="modal-media"><img id="modalImg" src="" alt=""></div>
+    <div class="modal-body">
+      <button class="modal-close" id="modalClose" aria-label="Fermer">✕</button>
+      <p class="product-status" style="position:static;display:inline-block;" id="modalStatus"></p>
+      <p class="product-ref" id="modalRef"></p>
+      <h3 id="modalName"></h3>
+      <p class="modal-price" id="modalPrice"></p>
+      <p class="modal-description" id="modalDescription"></p>
+
+      <div class="option-group">
+        <p class="option-label">Couleur</p>
+        <div class="option-swatches" id="modalColors"></div>
+      </div>
+      <div class="option-group">
+        <p class="option-label">Taille</p>
+        <div class="option-sizes" id="modalSizes"></div>
+      </div>
+      <div class="qty-row">
+        <p class="option-label" style="margin:0;">Quantité</p>
+        <div class="qty-control">
+          <button id="qtyMinus">−</button>
+          <span id="qtyValue">1</span>
+          <button id="qtyPlus">+</button>
+        </div>
+      </div>
+      <p class="form-error" id="modalError"></p>
+      <button class="btn btn-gold btn-block" id="addToCart">Ajouter à ma sélection</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="scrim" id="scrim"></div>
+<aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true">
+  <div class="cart-head">
+    <h3>Ma sélection</h3>
+    <button class="modal-close" id="cartClose" aria-label="Fermer">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer" id="cartFooter">
+    <div class="cart-total"><span>Total indicatif</span><strong id="cartTotal">0 FCFA</strong></div>
+    <div class="field"><label for="buyerName">Votre nom</label><input id="buyerName" type="text" placeholder="Nom et prénom"></div>
+    <div class="field"><label for="buyerPhone">Votre numéro</label><input id="buyerPhone" type="tel" placeholder="Ex. 90 00 00 00"></div>
+    <button class="btn btn-gold btn-block" id="sendWhatsapp">Envoyer ma demande sur WhatsApp</button>
+  </div>
+</aside>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
